@@ -1,14 +1,13 @@
 # Edit Object Vars Extended
-Originally created by Jojo989 but now updated and extended by me, GWDdoS.
+Extended version of the original Edit Object Vars mod created by Jojo989.
 
 # Features
-Contains many features to edit the variables of objects in the editor by clicking the button when selecting an object. Many more features planed for the future as well!
+Contains many features to edit the variables of objects in the editor by clicking the button when selecting an object. Many more features planned for the future as well!
 
 - Edit Position X and Y
 - Edit Scale X and Y
 - Edit Rotation
 - Edit Z Order
-- Mobile/Mac support
 - Edit RScale X And Y
 
 # Planned Features
@@ -20,5 +19,5 @@ Contains many features to edit the variables of objects in the editor by clickin
 
 # Credits
 - Jojo989: Original creator of this mod
-- GWDdoS: Current maintainer and updater of this mod
-- slideglide: Made the v2.1.1 rewrite
+- GWDdoS: previous maintainer of the mod
+- slideglide: current maintainer of the mod

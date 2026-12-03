@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"mac": "2.2091",
@@ -9,7 +9,7 @@
 	"id": "gwddos.editobjectvarsextended",
 	"name": "Edit Object Vars Extended",
 	"version": "v2.3.0",
-	"developers": ["Jojo989", "GWDdoS"],
+	"developers": ["Jojo989", "GWDdoS", "slideglide"],
 	"description": "Mod to edit object variables",
 	"resources": {
 		"spritesheets": {
@@ -17,5 +17,8 @@
 				"resources/*.png"
 			]
 		}
-	}
+	},
+    "dependencies": {
+        "alphalaneous.editortab_api": ">=v3.0.0-beta.5"
+    }
 }
